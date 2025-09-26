@@ -5,16 +5,16 @@
             "label": "C/C++: g++.exe build active file",
             "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
             "args": [
-                "-fdiagnostics-color=always",
-                "-g",
-                "${file}",
-                "-I${fileDirname}",                        // so it finds matplotlibcpp.h
-                "-IC:/msys64/ucrt64/include/python3.11",    // Python include dir
-                "-LC:/msys64/ucrt64/lib",                   // Python lib dir
-                "-lpython3.11",                             // link against Python
-                "-o",
-                "${fileDirname}\\${fileBasenameNoExtension}.exe"
-            ],
+                        "-fdiagnostics-color=always",
+                        "-g",
+                        "${file}",
+                        "-I${fileDirname}",
+                        "-IC:/msys64/ucrt64/include/python3.12",
+                        "-LC:/msys64/ucrt64/lib",
+                        "-lpython3.12",
+                        "-o",
+                        "${fileDirname}\\${fileBasenameNoExtension}.exe"
+                    ],
             "options": {
                 "cwd": "${fileDirname}"
             },
